@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Monday, November 30, 2026</title>
+    <description>Encryption rumors and a new cryptographers&#x27; review group, Claude sabotage claims, OpenAI countersues Apple, AI shoppers on Black Friday, how Canva competes, honest tests of agents at work, and why SaaS can&#x27;t compete with AI subscriptions.</description>
+    <guid isPermaLink="false">daily-download-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-30.mp3" length="6449133" type="audio/mpeg"/>
+    <itunes:duration>806</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Friday, November 27, 2026</title>
     <description>OpenAI&#x27;s models thinking less and AI spend going flat, Google&#x27;s Gemini Orchestrator, llama.cpp 1.0, the token tax on non-English users, agents sharing hidden states, an AI quantum-gravity reality check, and running many agents.</description>
     <guid isPermaLink="false">daily-download-2026-11-27</guid>
     <pubDate>Fri, 27 Nov 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-27.mp3" length="6774765" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-27.mp3" length="6780567" type="audio/mpeg"/>
     <itunes:duration>846</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Tue, 20 Oct 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-20.mp3" length="6238935" type="audio/mpeg"/>
     <itunes:duration>779</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Monday, October 19, 2026</title>
-    <description>How AI is changing work at Anthropic, Replit switches to OpenAI, the AI pricing maze, and whether AI brings a golden or dark age for mathematics.</description>
-    <guid isPermaLink="false">daily-download-2026-10-19</guid>
-    <pubDate>Mon, 19 Oct 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-19.mp3" length="7553751" type="audio/mpeg"/>
-    <itunes:duration>943</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
