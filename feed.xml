@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Tuesday, December 1, 2026</title>
+    <description>Anthropic delays its next model and Dario Amodei calls for a speed limit on AI building AI, OpenAI&#x27;s intelligence caps, an expected Anthropic post-quantum encryption paper, Gemini 4 Neon&#x27;s surge, the Claude sabotage claims tested, and Ethan Mollick on the organizational AI gap.</description>
+    <guid isPermaLink="false">daily-download-2026-12-01</guid>
+    <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-01.mp3" length="6310701" type="audio/mpeg"/>
+    <itunes:duration>788</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Monday, November 30, 2026</title>
     <description>Encryption rumors and a new cryptographers&#x27; review group, Claude sabotage claims, OpenAI countersues Apple, AI shoppers on Black Friday, how Canva competes, honest tests of agents at work, and why SaaS can&#x27;t compete with AI subscriptions.</description>
     <guid isPermaLink="false">daily-download-2026-11-30</guid>
     <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-30.mp3" length="6449133" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-30.mp3" length="6454935" type="audio/mpeg"/>
     <itunes:duration>806</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Wed, 21 Oct 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-21.mp3" length="6114135" type="audio/mpeg"/>
     <itunes:duration>763</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Tuesday, October 20, 2026</title>
-    <description>AI proves the quasi-Riemann hypothesis, Jack Clark tells the IMF the singularity has begun, why benchmarks mislead, and a wave of fast, cheap models.</description>
-    <guid isPermaLink="false">daily-download-2026-10-20</guid>
-    <pubDate>Tue, 20 Oct 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-20.mp3" length="6238935" type="audio/mpeg"/>
-    <itunes:duration>779</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
