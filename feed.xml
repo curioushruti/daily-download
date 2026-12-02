@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Wednesday, December 2, 2026</title>
+    <description>Amazon releases Ergo, its first open-weights model, with a fast new inference chip. Independent reviewers call the lattice crypto attack &#x27;galactic&#x27; in cost. Ramp finds no sign of autonomous AI yet. Plus Nvidia&#x27;s Nemotron 4, CellGemma, and Tom Tunguz&#x27;s 2027 predictions.</description>
+    <guid isPermaLink="false">daily-download-2026-12-02</guid>
+    <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-02.mp3" length="7592493" type="audio/mpeg"/>
+    <itunes:duration>949</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Tuesday, December 1, 2026</title>
     <description>Anthropic delays its next model and Dario Amodei calls for a speed limit on AI building AI, OpenAI&#x27;s intelligence caps, an expected Anthropic post-quantum encryption paper, Gemini 4 Neon&#x27;s surge, the Claude sabotage claims tested, and Ethan Mollick on the organizational AI gap.</description>
     <guid isPermaLink="false">daily-download-2026-12-01</guid>
     <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-01.mp3" length="6310701" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-01.mp3" length="6316503" type="audio/mpeg"/>
     <itunes:duration>788</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Thu, 22 Oct 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-22.mp3" length="6476055" type="audio/mpeg"/>
     <itunes:duration>808</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Wednesday, October 21, 2026</title>
-    <description>DeepSeek open-sources DeepInfer, Claude designs scorpion-toxin binders, METR reviews Anthropic&#x27;s risk report, Pichai, Mollick, the end of Foursquare and more.</description>
-    <guid isPermaLink="false">daily-download-2026-10-21</guid>
-    <pubDate>Wed, 21 Oct 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-21.mp3" length="6114135" type="audio/mpeg"/>
-    <itunes:duration>763</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
