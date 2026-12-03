@@ -1,0 +1,1 @@
+The NSA tells national security systems to move to post-quantum cryptography now, and Filippo Valsorda reads between the lines. Plus Dwarkesh Patel on releasing internal models, RSI Bench, agent memory and formal proofs, Amazon's DuckDB bet, and Gemini 4 Live.

@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Thursday, December 3, 2026</title>
+    <description>The NSA tells national security systems to move to post-quantum cryptography now, and Filippo Valsorda reads between the lines. Plus Dwarkesh Patel on releasing internal models, RSI Bench, agent memory and formal proofs, Amazon&#x27;s DuckDB bet, and Gemini 4 Live.</description>
+    <guid isPermaLink="false">daily-download-2026-12-03</guid>
+    <pubDate>Thu, 03 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-03.mp3" length="6771501" type="audio/mpeg"/>
+    <itunes:duration>846</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Wednesday, December 2, 2026</title>
     <description>Amazon releases Ergo, its first open-weights model, with a fast new inference chip. Independent reviewers call the lattice crypto attack &#x27;galactic&#x27; in cost. Ramp finds no sign of autonomous AI yet. Plus Nvidia&#x27;s Nemotron 4, CellGemma, and Tom Tunguz&#x27;s 2027 predictions.</description>
     <guid isPermaLink="false">daily-download-2026-12-02</guid>
     <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-02.mp3" length="7592493" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-02.mp3" length="7598295" type="audio/mpeg"/>
     <itunes:duration>949</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Fri, 23 Oct 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-23.mp3" length="6525399" type="audio/mpeg"/>
     <itunes:duration>814</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Thursday, October 22, 2026</title>
-    <description>PHP2Shell and a very bad security day, Anthropic&#x27;s Claude Duet, the Flint local coding model, AI models hiding messages in pictures, and Terry Tao&#x27;s blog on young mathematicians.</description>
-    <guid isPermaLink="false">daily-download-2026-10-22</guid>
-    <pubDate>Thu, 22 Oct 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-22.mp3" length="6476055" type="audio/mpeg"/>
-    <itunes:duration>808</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
