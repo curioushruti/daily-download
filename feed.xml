@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Friday, December 4, 2026</title>
+    <description>The post-quantum alarm gets louder: eight tech giants back faster migration and Cloudflare pulls its deadline to 2027. Plus Cognition at $78B while early-stage SaaS growth halves, GPT-6.2 Astra, Qwen 4 and MiniMax M4, Anthropic&#x27;s honeytokens, and AWS on attacks against AI systems.</description>
+    <guid isPermaLink="false">daily-download-2026-12-04</guid>
+    <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-04.mp3" length="6085485" type="audio/mpeg"/>
+    <itunes:duration>760</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Thursday, December 3, 2026</title>
     <description>The NSA tells national security systems to move to post-quantum cryptography now, and Filippo Valsorda reads between the lines. Plus Dwarkesh Patel on releasing internal models, RSI Bench, agent memory and formal proofs, Amazon&#x27;s DuckDB bet, and Gemini 4 Live.</description>
     <guid isPermaLink="false">daily-download-2026-12-03</guid>
     <pubDate>Thu, 03 Dec 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-03.mp3" length="6771501" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-03.mp3" length="6777303" type="audio/mpeg"/>
     <itunes:duration>846</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Mon, 26 Oct 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-26.mp3" length="5800983" type="audio/mpeg"/>
     <itunes:duration>724</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Friday, October 23, 2026</title>
-    <description>Claude formally proves 123 libraries can&#x27;t crash, METR red-teams OpenAI&#x27;s agent monitor, Claude&#x27;s text watermark, Anthropic&#x27;s own source control, Meta&#x27;s open Muse model and more.</description>
-    <guid isPermaLink="false">daily-download-2026-10-23</guid>
-    <pubDate>Fri, 23 Oct 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-23.mp3" length="6525399" type="audio/mpeg"/>
-    <itunes:duration>814</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
