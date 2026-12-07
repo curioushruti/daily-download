@@ -1,0 +1,1 @@
+OpenAI and Anthropic say they each found weaknesses in internet cryptography, and Chrome sets a March deadline for P-256. Plus Anthropic's case against pacing by pretraining loss alone, OpenAI's Poincaré claim, an audit of AI benchmark graders, and SQLite's last human release.

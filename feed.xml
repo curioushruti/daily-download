@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Monday, December 7, 2026</title>
+    <description>OpenAI and Anthropic say they each found weaknesses in internet cryptography, and Chrome sets a March deadline for P-256. Plus Anthropic&#x27;s case against pacing by pretraining loss alone, OpenAI&#x27;s Poincaré claim, an audit of AI benchmark graders, and SQLite&#x27;s last human release.</description>
+    <guid isPermaLink="false">daily-download-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-07.mp3" length="5691501" type="audio/mpeg"/>
+    <itunes:duration>711</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Friday, December 4, 2026</title>
     <description>The post-quantum alarm gets louder: eight tech giants back faster migration and Cloudflare pulls its deadline to 2027. Plus Cognition at $78B while early-stage SaaS growth halves, GPT-6.2 Astra, Qwen 4 and MiniMax M4, Anthropic&#x27;s honeytokens, and AWS on attacks against AI systems.</description>
     <guid isPermaLink="false">daily-download-2026-12-04</guid>
     <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-04.mp3" length="6085485" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-04.mp3" length="6091287" type="audio/mpeg"/>
     <itunes:duration>760</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Tue, 27 Oct 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-27.mp3" length="5310807" type="audio/mpeg"/>
     <itunes:duration>663</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Monday, October 26, 2026</title>
-    <description>Kimi K3.1 Pro nears the frontier with open weights promised, the OpenAI and Anthropic price war, Black October in security, Apple&#x27;s 20B on-device model, an old network beating frontier models at skin cancer, and more.</description>
-    <guid isPermaLink="false">daily-download-2026-10-26</guid>
-    <pubDate>Mon, 26 Oct 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-26.mp3" length="5800983" type="audio/mpeg"/>
-    <itunes:duration>724</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
