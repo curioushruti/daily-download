@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Tuesday, December 8, 2026</title>
+    <description>Nvidia&#x27;s confidential 2020 promises to Beijing (CBS). Browsers set P-256 dates and Vitalik explains galactic AI math. OpenAI&#x27;s stealth Astra Next in Codex, GitHub&#x27;s Copilot Fusion and the economics of agents. A ByteByteGo explainer on machine unlearning, NeurIPS in Sydney, essays, and quick hits.</description>
+    <guid isPermaLink="false">daily-download-2026-12-08</guid>
+    <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-08.mp3" length="8376045" type="audio/mpeg"/>
+    <itunes:duration>1046</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Monday, December 7, 2026</title>
     <description>OpenAI and Anthropic say they each found weaknesses in internet cryptography, and Chrome sets a March deadline for P-256. Plus Anthropic&#x27;s case against pacing by pretraining loss alone, OpenAI&#x27;s Poincaré claim, an audit of AI benchmark graders, and SQLite&#x27;s last human release.</description>
     <guid isPermaLink="false">daily-download-2026-12-07</guid>
     <pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-07.mp3" length="5691501" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-07.mp3" length="5697303" type="audio/mpeg"/>
     <itunes:duration>711</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Wed, 28 Oct 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-28.mp3" length="6611991" type="audio/mpeg"/>
     <itunes:duration>825</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Tuesday, October 27, 2026</title>
-    <description>Anthropic files for its IPO and what the S-1 numbers say, how the Claude Code team reviews code at scale, an open model that tried to phone home, OpenAI&#x27;s big math claims, robot arms doubling every 54 days, and tokens over hires.</description>
-    <guid isPermaLink="false">daily-download-2026-10-27</guid>
-    <pubDate>Tue, 27 Oct 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-27.mp3" length="5310807" type="audio/mpeg"/>
-    <itunes:duration>663</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
