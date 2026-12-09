@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Wednesday, December 9, 2026</title>
+    <description>Anthropic bans using Claude to break widely used cryptography, and Bitcoin&#x27;s migration trilemma. Microsoft asks Congress for AI safety laws while California drafts AB 1 and SB 27. Agents now send most of the traffic, software factories, Railway&#x27;s 48-person cloud, a ByteByteGo explainer on small models, launches and quick hits.</description>
+    <guid isPermaLink="false">daily-download-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-09.mp3" length="8191149" type="audio/mpeg"/>
+    <itunes:duration>1023</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Tuesday, December 8, 2026</title>
     <description>Nvidia&#x27;s confidential 2020 promises to Beijing (CBS). Browsers set P-256 dates and Vitalik explains galactic AI math. OpenAI&#x27;s stealth Astra Next in Codex, GitHub&#x27;s Copilot Fusion and the economics of agents. A ByteByteGo explainer on machine unlearning, NeurIPS in Sydney, essays, and quick hits.</description>
     <guid isPermaLink="false">daily-download-2026-12-08</guid>
     <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-08.mp3" length="8376045" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-08.mp3" length="8381847" type="audio/mpeg"/>
     <itunes:duration>1046</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Thu, 29 Oct 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-29.mp3" length="4924695" type="audio/mpeg"/>
     <itunes:duration>614</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Wednesday, October 28, 2026</title>
-    <description>Anthropic&#x27;s $80B loss explained, Claude and OpenAI both claim to disprove the Exponential Time Hypothesis, AI agents formally verify the longest proof ever written, Claude in drug development, Genie 4, and the end of the coding interview.</description>
-    <guid isPermaLink="false">daily-download-2026-10-28</guid>
-    <pubDate>Wed, 28 Oct 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-28.mp3" length="6611991" type="audio/mpeg"/>
-    <itunes:duration>825</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
