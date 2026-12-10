@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Thursday, December 10, 2026</title>
+    <description>AI partially solves the Yang-Mills problem and Claude finds a dwarf planet candidate. Chris Soghoian on who should pick the internet&#x27;s new locks. Year-end token reports from OpenRouter, Vercel and LLM Gateway, and Ramp&#x27;s reality check. Spotify, Grab and Uber on cheaper, checkable agents, new safety research, launches and quick hits.</description>
+    <guid isPermaLink="false">daily-download-2026-12-10</guid>
+    <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-10.mp3" length="8016045" type="audio/mpeg"/>
+    <itunes:duration>1001</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Wednesday, December 9, 2026</title>
     <description>Anthropic bans using Claude to break widely used cryptography, and Bitcoin&#x27;s migration trilemma. Microsoft asks Congress for AI safety laws while California drafts AB 1 and SB 27. Agents now send most of the traffic, software factories, Railway&#x27;s 48-person cloud, a ByteByteGo explainer on small models, launches and quick hits.</description>
     <guid isPermaLink="false">daily-download-2026-12-09</guid>
     <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-09.mp3" length="8191149" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-09.mp3" length="8196951" type="audio/mpeg"/>
     <itunes:duration>1023</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Fri, 30 Oct 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-30.mp3" length="8282583" type="audio/mpeg"/>
     <itunes:duration>1034</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Thursday, October 29, 2026</title>
-    <description>Google&#x27;s Gemini 4 Carbon tops the leaderboards and goes to cyber defenders first, Nathan Lambert on the benchmarker&#x27;s dilemma, AI-built games that are finally fun, Anthropic&#x27;s new enterprise reports, and the future of the firm.</description>
-    <guid isPermaLink="false">daily-download-2026-10-29</guid>
-    <pubDate>Thu, 29 Oct 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-10-29.mp3" length="4924695" type="audio/mpeg"/>
-    <itunes:duration>614</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
