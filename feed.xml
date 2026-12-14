@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Monday, December 14, 2026</title>
+    <description>OpenAI&#x27;s GPT-6.3 Astra, a second claimed proof of the abc conjecture, search smuggling and a plugin that makes coding agents worse, an insurer spending more on AI than it saves, the TRACE Act fight over open models, and an AI audit of Alzheimer&#x27;s papers.</description>
+    <guid isPermaLink="false">daily-download-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-14.mp3" length="7516461" type="audio/mpeg"/>
+    <itunes:duration>939</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Friday, December 11, 2026</title>
     <description>Anthropic says its models may be speeding up its own research, Andrew Ng on why chatbots can hurt learning, Stripe and Epoch on AI revenue, the Nscale pause, Amazon&#x27;s Ergo, developers paid to train AI, crypto as the next Y2K, and why software factories should ship less.</description>
     <guid isPermaLink="false">daily-download-2026-12-11</guid>
     <pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-11.mp3" length="7406253" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-11.mp3" length="7412055" type="audio/mpeg"/>
     <itunes:duration>925</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Tue, 03 Nov 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-03.mp3" length="5783895" type="audio/mpeg"/>
     <itunes:duration>722</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Monday, November 2, 2026</title>
-    <description>Wall Street gets nervous about AI spending as Google says AI Mode hurt search revenue, OpenAI raises less than hoped, and Anthropic&#x27;s S-1 shows its first profitable quarter. Plus a correction on the Claude Code extension story, new Claude Ultra limits, three safety papers on hidden failure modes, Frank Calegari on how mathematics has changed, Postgres 19&#x27;s AI-driven delay, hiring junior engineers, and quick hits.</description>
-    <guid isPermaLink="false">daily-download-2026-11-02</guid>
-    <pubDate>Mon, 02 Nov 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-02.mp3" length="7236567" type="audio/mpeg"/>
-    <itunes:duration>903</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
