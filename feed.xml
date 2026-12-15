@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Tuesday, December 15, 2026</title>
+    <description>OpenAI&#x27;s Skydive and Google&#x27;s Gemini agent take over your computer and errands, a closer look at GPT-6.3 Astra&#x27;s system card, how ChatGPT&#x27;s ad system works, why intelligence keeps getting cheaper, building a company on trust, and a wartime technique for rare earths.</description>
+    <guid isPermaLink="false">daily-download-2026-12-15</guid>
+    <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-15.mp3" length="6312045" type="audio/mpeg"/>
+    <itunes:duration>788</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Monday, December 14, 2026</title>
     <description>OpenAI&#x27;s GPT-6.3 Astra, a second claimed proof of the abc conjecture, search smuggling and a plugin that makes coding agents worse, an insurer spending more on AI than it saves, the TRACE Act fight over open models, and an AI audit of Alzheimer&#x27;s papers.</description>
     <guid isPermaLink="false">daily-download-2026-12-14</guid>
     <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-14.mp3" length="7516461" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-14.mp3" length="7522263" type="audio/mpeg"/>
     <itunes:duration>939</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Wed, 04 Nov 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-04.mp3" length="6897303" type="audio/mpeg"/>
     <itunes:duration>861</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Tuesday, November 3, 2026</title>
-    <description>Anthropic&#x27;s amended IPO filing says it may soon hit its threshold for AI-accelerated progress, and reports $33B in nine-month revenue. Plus the debate over models editing neural network weights directly, Claude message threads, the case for agents with one tool, Microsoft&#x27;s Copilot Cowork lessons, Karri Saarinen on organizations overwhelmed by their own output, a16z on AI app premiums, and quick hits.</description>
-    <guid isPermaLink="false">daily-download-2026-11-03</guid>
-    <pubDate>Tue, 03 Nov 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-03.mp3" length="5783895" type="audio/mpeg"/>
-    <itunes:duration>722</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
