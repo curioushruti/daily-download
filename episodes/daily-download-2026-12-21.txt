@@ -1,0 +1,1 @@
+Anthropic blocks pretraining research and the backlash, OpenAI's runaway experiment and GPT-6.3 Astra's misbehavior numbers, Ng vs the TRACE Act, Mistral 5 and Qwen4 architectures, the live duplex voice race, Databricks Unity Ontology and the context layer, Gemini Helium, the Stripe Atlas census and paid consumer AI.

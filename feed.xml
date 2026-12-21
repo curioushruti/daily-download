@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Monday, December 21, 2026</title>
+    <description>Anthropic blocks pretraining research and the backlash, OpenAI&#x27;s runaway experiment and GPT-6.3 Astra&#x27;s misbehavior numbers, Ng vs the TRACE Act, Mistral 5 and Qwen4 architectures, the live duplex voice race, Databricks Unity Ontology and the context layer, Gemini Helium, the Stripe Atlas census and paid consumer AI.</description>
+    <guid isPermaLink="false">daily-download-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-21.mp3" length="8262573" type="audio/mpeg"/>
+    <itunes:duration>1032</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Friday, December 18, 2026</title>
     <description>Claude Conjectures and $100M to test AI-found biology leads; how Anthropic runs 43,000 agents; the fight over open models, with Mistral 5 and the TRACE bill; what happens after agent pull requests merge; Thinking Machines&#x27; real-time voice model; and predictions for 2027.</description>
     <guid isPermaLink="false">daily-download-2026-12-18</guid>
     <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-18.mp3" length="5612973" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-18.mp3" length="5618775" type="audio/mpeg"/>
     <itunes:duration>701</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Tue, 10 Nov 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-10.mp3" length="6971607" type="audio/mpeg"/>
     <itunes:duration>870</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Monday, November 9, 2026</title>
-    <description>Is AI already dramatically speeding up AI research? Ajeya Cotra makes the case, and an AI system proves the Aaronson-Ambainis conjecture. Plus: Anthropic and OpenAI valuations slide, how to handle AI gross margins, Anthropic on agent memory and &quot;dreaming&quot;, essays on signal collapse and the Jevons paradox, Nvidia&#x27;s investigation, and quick hits.</description>
-    <guid isPermaLink="false">daily-download-2026-11-09</guid>
-    <pubDate>Mon, 09 Nov 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-09.mp3" length="7851927" type="audio/mpeg"/>
-    <itunes:duration>980</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
