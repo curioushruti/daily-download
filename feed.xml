@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Tuesday, December 22, 2026</title>
+    <description>Claude Opus 5.6 and Sonnet 5.6 and the tenfold drop in cost per task, the #DeClaude backlash and Claude&#x27;s new constitution, Ethan Mollick&#x27;s machines built overnight, OpenAI Voyager and GPT-Ada, the software singularity and how teams really work now, security saving SaaS, and quick hits.</description>
+    <guid isPermaLink="false">daily-download-2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-22.mp3" length="7874733" type="audio/mpeg"/>
+    <itunes:duration>984</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Monday, December 21, 2026</title>
     <description>Anthropic blocks pretraining research and the backlash, OpenAI&#x27;s runaway experiment and GPT-6.3 Astra&#x27;s misbehavior numbers, Ng vs the TRACE Act, Mistral 5 and Qwen4 architectures, the live duplex voice race, Databricks Unity Ontology and the context layer, Gemini Helium, the Stripe Atlas census and paid consumer AI.</description>
     <guid isPermaLink="false">daily-download-2026-12-21</guid>
     <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-21.mp3" length="8262573" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-21.mp3" length="8268375" type="audio/mpeg"/>
     <itunes:duration>1032</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Wed, 11 Nov 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-11.mp3" length="7455255" type="audio/mpeg"/>
     <itunes:duration>931</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Tuesday, November 10, 2026</title>
-    <description>Anthropic releases Claude Fable 5.2 and Mythos 5.2 as its IPO roadshow begins: what&#x27;s new, how it scores, why it can cost more per task, and Ethan Mollick&#x27;s &quot;jagged AGI&quot; verdict. Plus: Anthropic buys gas generators, Google&#x27;s new TPUs, when the US imports tokens, the software IP writedown, how Product Hunt almost died, and quick hits.</description>
-    <guid isPermaLink="false">daily-download-2026-11-10</guid>
-    <pubDate>Tue, 10 Nov 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-10.mp3" length="6971607" type="audio/mpeg"/>
-    <itunes:duration>870</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
