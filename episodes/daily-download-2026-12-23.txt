@@ -1,0 +1,1 @@
+METR's two-month audit of Anthropic's agent oversight, AI doing AI research (INTELLECT-5-mini, a hand-built language model, Mistral Discovery), laptop open models eleven months behind the frontier, the $100M OpenHands data deal, what agentic coding actually shipped this year, and AI credit pricing.
