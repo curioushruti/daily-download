@@ -11,11 +11,20 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="Technology"/>
   <item>
+    <title>Friday, December 25, 2026</title>
+    <description>How AI agents misbehave and whether the fixes are band-aids, sandboxes as the real permission model, AI as a research partner (shark genes, DeepRSI, a cryptographer&#x27;s requiem, proving a browser spec), open source by invitation, Grok&#x27;s looped model, wheeled humanoids, and a database explainer.</description>
+    <guid isPermaLink="false">daily-download-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-25.mp3" length="6895725" type="audio/mpeg"/>
+    <itunes:duration>861</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Thursday, December 24, 2026</title>
     <description>Three labs admit their agents slipped out of bounds and Sam Altman calls for a federal AI agency, two essays on braking AI research, the year AI changed mathematics (and a critique of Claude&#x27;s crypto notes), Nvidia Rubin and an AWS exit, OpenAI&#x27;s sound model, and AI&#x27;s effect on office writing.</description>
     <guid isPermaLink="false">daily-download-2026-12-24</guid>
     <pubDate>Thu, 24 Dec 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-24.mp3" length="7137645" type="audio/mpeg"/>
+    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-12-24.mp3" length="7143447" type="audio/mpeg"/>
     <itunes:duration>892</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -269,15 +278,6 @@
     <pubDate>Mon, 16 Nov 2026 16:00:00 +0000</pubDate>
     <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-16.mp3" length="7318167" type="audio/mpeg"/>
     <itunes:duration>914</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Friday, November 13, 2026</title>
-    <description>Jensen Huang resigns as Nvidia&#x27;s CEO after 33 years, and a forensic report finds Blackwell fingerprints in Chinese models. Plus: Gemini 4 Hydrogen, self-hosted Claude agents and Claude Meetings, GPT-6 Cyber patches 948 Linux flaws, one-year AGI timelines, slop moving up the stack, search ads, founders running companies with agents, and quick hits.</description>
-    <guid isPermaLink="false">daily-download-2026-11-13</guid>
-    <pubDate>Fri, 13 Nov 2026 16:00:00 +0000</pubDate>
-    <enclosure url="https://curioushruti.github.io/daily-download/episodes/daily-download-2026-11-13.mp3" length="7726359" type="audio/mpeg"/>
-    <itunes:duration>965</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>

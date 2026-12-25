@@ -1,0 +1,1 @@
+How AI agents misbehave and whether the fixes are band-aids, sandboxes as the real permission model, AI as a research partner (shark genes, DeepRSI, a cryptographer's requiem, proving a browser spec), open source by invitation, Grok's looped model, wheeled humanoids, and a database explainer.
